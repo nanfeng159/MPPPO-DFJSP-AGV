@@ -1,0 +1,28 @@
+parameter,value,candidate_order,config_hash,seed,best_validation_mean_tardiness,best_episode,final_validation_mean_tardiness,training_seconds,output_dir
+noise_beta,0.0,0,a8922ccc19,3407,318.05,252,349.65,4641.568300485611,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_a8922ccc19\seed_3407
+noise_beta,0.0,0,a8922ccc19,3408,189.83666666666667,1000,189.83666666666667,4194.115547180176,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_a8922ccc19\seed_3408
+noise_beta,0.0,0,a8922ccc19,3409,111.38333333333333,1000,111.38333333333333,4415.896711111069,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_a8922ccc19\seed_3409
+noise_beta,0.5,1,2677eedef3,3407,210.54,1000,210.54,4256.043491125107,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2677eedef3\seed_3407
+noise_beta,0.5,1,2677eedef3,3408,225.88,252,237.9333333333333,4016.363692760468,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2677eedef3\seed_3408
+noise_beta,0.5,1,2677eedef3,3409,133.79333333333335,252,212.03000000000003,4701.389842271805,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2677eedef3\seed_3409
+noise_beta,1.0,2,78cc427ace,3407,153.95,504,504.51333333333343,3973.8097343444815,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_78cc427ace\seed_3407
+noise_beta,1.0,2,78cc427ace,3408,233.36,504,302.9,4312.250627994537,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_78cc427ace\seed_3408
+noise_beta,1.0,2,78cc427ace,3409,149.11666666666667,1000,149.11666666666667,4539.377979516983,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_78cc427ace\seed_3409
+clip_eps,0.1,0,4998bd5fa7,3407,100.24666666666667,1000,100.24666666666667,4140.420094251633,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_4998bd5fa7\seed_3407
+clip_eps,0.1,0,4998bd5fa7,3408,242.29333333333335,252,255.46666666666664,4569.511842489243,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_4998bd5fa7\seed_3408
+clip_eps,0.1,0,4998bd5fa7,3409,111.30333333333333,756,185.18,5710.397531509399,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_4998bd5fa7\seed_3409
+clip_eps,0.2,1,2677eedef3,3407,210.54000000000002,1000,210.54000000000002,4256.043491125107,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2677eedef3\seed_3407
+clip_eps,0.2,1,2677eedef3,3408,225.88000000000002,252,237.93333333333334,4016.3636927604675,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2677eedef3\seed_3408
+clip_eps,0.2,1,2677eedef3,3409,133.79333333333335,252,212.03000000000003,4701.389842271805,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2677eedef3\seed_3409
+clip_eps,0.3,2,2ca1248e1e,3407,196.1233333333333,1000,196.1233333333333,4344.507570505142,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2ca1248e1e\seed_3407
+clip_eps,0.3,2,2ca1248e1e,3408,221.02333333333337,1000,221.02333333333337,4450.380115747452,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2ca1248e1e\seed_3408
+clip_eps,0.3,2,2ca1248e1e,3409,160.51,504,178.37000000000003,4474.447124242783,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2ca1248e1e\seed_3409
+learning_rate_pair,3e-4 / 1e-3,0,a2110cb260,3407,122.11666666666665,756,126.62333333333333,3874.316033601761,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_a2110cb260\seed_3407
+learning_rate_pair,3e-4 / 1e-3,0,a2110cb260,3408,223.45666666666665,756,235.85333333333332,3542.3896470069885,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_a2110cb260\seed_3408
+learning_rate_pair,3e-4 / 1e-3,0,a2110cb260,3409,240.37333333333336,504,256.2,3666.0982010364532,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_a2110cb260\seed_3409
+learning_rate_pair,1e-3 / 3e-3,1,2677eedef3,3407,210.54000000000002,1000,210.54000000000002,4256.043491125107,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2677eedef3\seed_3407
+learning_rate_pair,1e-3 / 3e-3,1,2677eedef3,3408,225.88000000000002,252,237.93333333333334,4016.3636927604675,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2677eedef3\seed_3408
+learning_rate_pair,1e-3 / 3e-3,1,2677eedef3,3409,133.79333333333335,252,212.03000000000003,4701.389842271805,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_2677eedef3\seed_3409
+learning_rate_pair,3e-3 / 1e-2,2,ed2e928352,3407,130.63666666666666,252,287.36333333333334,3547.2440826892853,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_ed2e928352\seed_3407
+learning_rate_pair,3e-3 / 1e-2,2,ed2e928352,3408,259.92,1000,259.92,3582.1842279434204,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_ed2e928352\seed_3408
+learning_rate_pair,3e-3 / 1e-2,2,ed2e928352,3409,204.05,504,215.15666666666667,3784.5289072990417,C:\Users\建茹\Desktop\曲相关文件\资料整理\资料整理\论文源代码\第二篇\dfjsp-agv\required_parameter_results\runs\cfg_ed2e928352\seed_3409

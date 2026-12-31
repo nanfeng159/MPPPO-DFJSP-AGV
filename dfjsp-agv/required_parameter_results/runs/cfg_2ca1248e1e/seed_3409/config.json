@@ -1,0 +1,38 @@
+{
+  "mpppo": {
+    "hidden_dim": 100,
+    "actor_lr": 0.001,
+    "critic_lr": 0.003,
+    "gamma": 0.999,
+    "clip_eps": 0.3,
+    "update_epochs": 10,
+    "max_grad_norm": 0.5,
+    "memory_episodes": 9,
+    "batch_size_factor": 2.0,
+    "use_resblock": true,
+    "use_colored_noise": true,
+    "noise_beta": 0.5,
+    "noise_scale": 1.0,
+    "noise_during_update": true,
+    "use_per": true,
+    "per_alpha": 0.6,
+    "per_beta_start": 0.4,
+    "per_beta_end": 1.0,
+    "per_convergence_updates": 2000,
+    "per_repeats": 1,
+    "max_episodes": 1000,
+    "eval_interval": 250,
+    "validation_instances": 10,
+    "eval_repeats": 1,
+    "deterministic_eval": true,
+    "regenerate_train_instance_each_episode": false
+  },
+  "environment": {
+    "machines": 10,
+    "agvs": 5,
+    "new_jobs": 20,
+    "arrival_mean": 50.0
+  },
+  "seed": 3409,
+  "device": "cpu"
+}
